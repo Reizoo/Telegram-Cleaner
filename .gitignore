@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+
+progress_*.json
+multi_ban_results.csv
+to_ban.xlsx
